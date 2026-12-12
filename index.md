@@ -27,7 +27,6 @@
 从 CLI 本地工具向 Provider 平台服务的演化：
 
 - [Provider 与 CLI](platform/provider-and-cli.md) - 混合治理模式设计
-- [演化路线图](platform/evolution-roadmap.md) - 三阶段演化计划
 - [演化本质](platform/evolution-essence.md) - 从个人工具到组织基础设施
 - [架构评估](platform/architecture-evaluation.md) - 第三方专业评估（A+ 级）
 - [架构留白](platform/architecture-leave-blank.md) - 为演化预留空间的设计哲学

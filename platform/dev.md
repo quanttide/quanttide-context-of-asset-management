@@ -60,8 +60,6 @@ GitHub 仓库
 - GitHub 仓库可导出契约副本
 - CLI 通过 API 操作
 
-演进路线图详见 [CLI 到 Provider 蓝图](../../../roadmap/cli-to-provider.md)。
-
 ## 第一阶段：API 化与身份认证（建立连接）
 
 让 CLI 具备"感知"服务端的能力，解决"你是谁"的问题。
